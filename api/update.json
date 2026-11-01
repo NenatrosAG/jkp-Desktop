@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "date": "2026-10-17",
+  "version": "1.0.2",
+  "date": "2026-11-1",
   "downloadUrl": "https://github.com/NenatrosAG/jkp-Desktop/releases/tag/Release",
-  "message": "EPG view added, Played History added, Playlist Delete & Refresh available, Bug fixes and performance improvements"
+  "message": "JKPPROP Fixed, Bug fixes and performance improvements"
 }
