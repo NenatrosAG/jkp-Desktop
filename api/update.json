@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "date": "2026-11-1",
+  "version": "1.0.3",
+  "date": "2026-12-14",
   "downloadUrl": "https://github.com/NenatrosAG/jkp-Desktop/releases/tag/Release",
-  "message": "JKPPROP Fixed, Bug fixes and performance improvements"
+  "message": "HD & 4K Stream Compatibility (HEVC & Dolby Audio): Added built-in automatic video/audio transcoding so channels using HEVC (H.265) or Dolby (AC-3 / EC-3) play smoothly., Added full support for URL-encoded piped stream links (%7C, ?%7C), inline drmScheme / drmLicense parameters, and multi-key ClearKey DRM streams., Improved playback reliability for live streams requiring dynamic session cookies, custom Origin, Referer, and User-Agent headers."
 }
